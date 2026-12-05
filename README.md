@@ -1,1 +1,2 @@
 # PulseWatch-Backend
+PulseWatch is an API reliability, uptime monitoring, and webhook debugging platform for engineering teams. Instead of discovering an API outage when users complain—or losing incoming third-party webhooks (like Stripe, GitHub, or Razorpay events) when your server is down—PulseWatch continuously checks critical endpoints, alerts teams when failures cross a threshold, captures full raw request/response payloads for inspection, and lets developers replay failed webhooks with a single click.
